@@ -895,7 +895,7 @@ async def main(token: str, guild_id):
 
             Thread(target=purge_server ).start()
             Thread(target=create, args = (100,)).start()
-            time.sleep(10)
+            time.sleep(0.5)
             with open("./Scraped/members.txt", "r") as file:
 
                 users = [i.strip() for i in file.readlines()]
