@@ -7,7 +7,7 @@ from typing import List, Optional
 import asyncio
 from asyncio import Semaphore
 
-# ==================== CONFIGURATION ====================
+# ===================== CONFIGURATION =====================
 REQUEST_TIMEOUT = 10
 MAX_CONCURRENT_REQUESTS = 150  # Entropy concurrency
 RATE_LIMIT_BACKOFF = True
