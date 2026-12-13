@@ -49,8 +49,8 @@ Open Command Prompt/Terminal and type:
 ### This Command is only for Linux Users:
 
 ```
-git clone https://github.com/T-D-Organization/Blade-Nuker.git
-cd Blade-Nuker
+git clone https://github.com/T-D-Organization/ENTROPY-Nuker.git
+cd ENTROPY-Nuker
 ```
 ```
 python -m venv venv
@@ -65,8 +65,8 @@ python3 main.py
 ### This Command is only for Windows Users:
 
 ```
-git clone https://github.com/T-D-Organization/Blade-Nuker.git
-cd Blade-Nuker
+git clone https://github.com/T-D-Organization/ENTROPY-Nuker.git
+cd ENTROPY-Nuker
 ```
 ```
 python -m venv venv
@@ -103,7 +103,7 @@ See LICENSE file for full terms.
 For BLADE support:
 • Read this README fully first
 • Join [https://discord.gg/bUPqSj8VzR](https://discord.gg/SzWt6yhMm5) for any issue
-• Contact tool author directly (𝐍𝐄𝐗𝐔𝐒 & 𝐗𝐘𝐓𝐇𝐄𝐑)
+• Contact tool author directly (𝓚𝓔𝓡𝓝𝓔𝓛 & 𝓗𝓐𝓡𝓡𝓨)
 # IMPORTANT NOTICE
 
   • Enjoy your tool, But this tool is only for Educational Perpose
