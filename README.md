@@ -100,7 +100,7 @@ See LICENSE file for full terms.
 ## 📞 SUPPORT
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-For BLADE support:
+For ENTROPY support:
 • Read this README fully first
 • Join [https://discord.gg/bUPqSj8VzR](https://discord.gg/SzWt6yhMm5) for any issue
 • Contact tool author directly (𝓚𝓔𝓡𝓝𝓔𝓛 & 𝓗𝓐𝓡𝓡𝓨)
